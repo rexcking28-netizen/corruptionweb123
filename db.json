@@ -1,0 +1,40 @@
+{
+  "reports": [
+    {
+      "id": "jz3juMMbw",
+      "title": "feeling not well",
+      "description": "gand marao aap",
+      "location": "jaipur",
+      "reporter": "tarako kyu chahiya naam mara",
+      "status": "open",
+      "createdAt": "2025-12-03T08:24:31.218Z"
+    },
+    {
+      "id": "gg6xLpp3W",
+      "title": "strengthening legal frameworks",
+      "description": "Strengthening legal frameworks means creating clearer and more enforcable laws, and improving the systems that supports justice. It focus on closing loop-holes, updating old regulations, and making sure anti–corruption policies are transparent and easy to enforece. This also includes setting up indipendent oversight bodys, improving whistleblower protection laws, and giving strict penalities for officials or private peoples who are involved in corrupt activities.",
+      "location": "jaipur",
+      "reporter": "anonymous",
+      "status": "open",
+      "createdAt": "2025-12-03T08:28:17.128Z"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "fdH7PlKX2",
+      "reportId": "jz3juMMbw",
+      "text": "Provide more details (who, when, where) to improve evidence and help authorities act.",
+      "author": "anonymous",
+      "votes": 9,
+      "createdAt": "2025-12-03T08:25:34.817Z"
+    },
+    {
+      "id": "BL03zGYbc",
+      "reportId": "jz3juMMbw",
+      "text": "gand marao",
+      "author": "anonymous",
+      "votes": 0,
+      "createdAt": "2025-12-03T08:25:52.170Z"
+    }
+  ]
+}

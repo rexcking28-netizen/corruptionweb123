@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IntegrityHub — Corruption Reporter</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg><span>Integrity<span class="accent">Hub</span></span></div>
+    <nav><a href="#report">Report</a><a href="#browse">Browse</a><a href="#about">About</a></nav>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="card hero">
+      <h1>Report corruption safely. Get practical AI-backed solutions.</h1>
+      <p>Submit anonymous or named reports, crowdsource solutions, and get AI-assisted next steps based on the details you provide.</p>
+      <a class="cta" href="#report">Make a report</a>
+    </section>
+
+    <section id="report" class="card">
+      <h2>Submit a report</h2>
+      <form id="reportForm" aria-label="Report corruption">
+        <div class="row"><label>Title <input id="title" required /></label><label>Location <input id="location" /></label></div>
+        <label>Description <textarea id="description" required placeholder="Be specific: who, when, where, how."></textarea></label>
+        <div class="row"><label>Your name (optional) <input id="reporter" /></label><label>Keep anonymous <input id="anonymous" type="checkbox" /></label></div>
+        <div class="actions">
+          <button type="submit" class="btn primary">Submit report</button>
+          <button id="aiSuggestBtn" type="button" class="btn ghost">Get AI suggestions</button>
+        </div>
+        <div id="aiArea" class="ai-area hidden" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="browse" class="card">
+      <h2>Recent reports</h2>
+      <div id="reports" class="reports-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="about" class="card small">
+      <h3>About this project</h3>
+      <p>College project demonstrating UX-focused web app design and a small built-in AI for practical suggestion generation. Includes Docker support.</p>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-inner">
+      <button id="closeModal" class="close" aria-label="Close dialog">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <small>Made for college — demo app. Do not expose sensitive personal data.</small>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
